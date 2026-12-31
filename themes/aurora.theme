@@ -1,0 +1,30 @@
+# Aurora theme — soft purples and greens (default).
+# Loaded by lib/theme.sh with `light` set to "true" or "false".
+
+if [[ "$light" == true ]]; then
+    __AURORA_C_USER='97'   __AURORA_C_HOST='28'   __AURORA_C_DIR='27'
+    __AURORA_C_GIT='166'   __AURORA_C_TIME='244'  __AURORA_C_VENV='30'
+    __AURORA_C_SSH='160'   __AURORA_C_JOBS='97'   __AURORA_C_OK='28'
+    __AURORA_C_ERR='160'   __AURORA_C_GOLD='130'  __AURORA_C_FAINT='249'
+    __AURORA_C_ARR1='98'   __AURORA_C_ARR2='97'   __AURORA_C_ARR3='140'
+    __AURORA_ACCENT='97'
+    __AURORA_P_OK_BG='28'    __AURORA_P_OK_FG='255'
+    __AURORA_P_ERR_BG='160'  __AURORA_P_ERR_FG='255'
+    __AURORA_P_USER_BG='97'  __AURORA_P_USER_FG='255'
+    __AURORA_P_DIR_BG='27'   __AURORA_P_DIR_FG='255'
+    __AURORA_P_GIT_BG='166'  __AURORA_P_GIT_FG='255'
+    __AURORA_P_META_BG='252' __AURORA_P_META_FG='236'
+else
+    __AURORA_C_USER='183'  __AURORA_C_HOST='114'  __AURORA_C_DIR='75'
+    __AURORA_C_GIT='216'   __AURORA_C_TIME='245'  __AURORA_C_VENV='73'
+    __AURORA_C_SSH='209'   __AURORA_C_JOBS='141'  __AURORA_C_OK='114'
+    __AURORA_C_ERR='204'   __AURORA_C_GOLD='222'  __AURORA_C_FAINT='240'
+    __AURORA_C_ARR1='98'   __AURORA_C_ARR2='141'  __AURORA_C_ARR3='183'
+    __AURORA_ACCENT='141'
+    __AURORA_P_OK_BG='114'   __AURORA_P_OK_FG='234'
+    __AURORA_P_ERR_BG='204'  __AURORA_P_ERR_FG='255'
+    __AURORA_P_USER_BG='98'  __AURORA_P_USER_FG='255'
+    __AURORA_P_DIR_BG='31'   __AURORA_P_DIR_FG='255'
+    __AURORA_P_GIT_BG='216'  __AURORA_P_GIT_FG='234'
+    __AURORA_P_META_BG='238' __AURORA_P_META_FG='252'
+fi

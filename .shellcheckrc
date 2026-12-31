@@ -1,0 +1,5 @@
+# ShellCheck configuration for Aurora's modular sourced Bash files.
+shell=bash
+external-sources=true
+# Modules under lib/ and themes/ intentionally share AURORA_* / __AURORA_* globals.
+disable=SC1091,SC2034,SC2153,SC2154

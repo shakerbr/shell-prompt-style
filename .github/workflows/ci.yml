@@ -1,0 +1,23 @@
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+jobs:
+  lint-and-test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Syntax check
+        run: |
+          bash -n aurora.sh bashrc install.sh bin/aurora tests/smoke.sh
+          bash -n lib/*.sh themes/*.theme
+
+      - name: ShellCheck
+        run: shellcheck -x aurora.sh bashrc install.sh bin/aurora lib/*.sh tests/smoke.sh
+
+      - name: Smoke tests
+        run: bash tests/smoke.sh

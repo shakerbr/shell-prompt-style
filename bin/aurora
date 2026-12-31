@@ -1,0 +1,14 @@
+#!/usr/bin/env bash
+set -euo pipefail
+
+# Executable wrapper so `aurora preview`, `aurora doctor`, and `aurora config`
+# work in scripts and non-interactive shells when symlinked to ~/.local/bin/aurora.
+SCRIPT_PATH="${BASH_SOURCE[0]}"
+if command -v readlink &>/dev/null; then
+    SCRIPT_PATH="$(readlink -f "$SCRIPT_PATH" 2>/dev/null || printf '%s' "$SCRIPT_PATH")"
+fi
+REPO_ROOT="$(cd "$(dirname "$SCRIPT_PATH")/.." && pwd)"
+
+# shellcheck source=../aurora.sh
+source "${REPO_ROOT}/aurora.sh"
+aurora "$@"
